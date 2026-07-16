@@ -1,0 +1,28 @@
+{
+  "name": "mockstall",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Deterministic STALL question-bank generation pipeline.",
+  "packageManager": "pnpm@11.7.0",
+  "type": "module",
+  "scripts": {
+    "parse": "tsx parser/cli/index.ts parse",
+    "validate": "tsx parser/cli/index.ts validate",
+    "rebuild": "tsx parser/cli/index.ts rebuild",
+    "stats": "tsx parser/cli/index.ts stats",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.4.149",
+    "pngjs": "^7.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/pngjs": "^6.0.5",
+    "tsx": "^4.20.0",
+    "typescript": "^5.8.0",
+    "vitest": "^3.2.0"
+  }
+}

@@ -1,10 +1,14 @@
 # Dependencies and build output
 node_modules/
+.pnpm-store/
+.pnpm-store/
 .next/
 out/
 coverage/
 playwright-report/
 test-results/
+question-bank/**
+!question-bank/.gitkeep
 
 # Local configuration and secrets
 .env

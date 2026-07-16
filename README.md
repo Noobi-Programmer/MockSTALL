@@ -27,6 +27,31 @@ Reference source material is retained in [`docs/reference`](docs/reference/).
 - Guest study works without an account. Signing in adds sync and saved progress.
 - No production code until the documentation milestones are accepted.
 
+## Pipeline and CLI Tools
+
+The deterministic question bank pipeline extracts, structure-validates, and outputs versioned JSON packs.
+
+### Scripts
+- **Restore dependencies**: `npx pnpm install`
+- **Run Typechecking**: `npx pnpm typecheck`
+- **Run Unit Tests**: `npx pnpm test`
+
+### CLI Commands
+Use the pipeline command-line interface to parse, validate, and gather stats:
+```bash
+# Parse a PDF and output structured JSON and images
+npx pnpm parse --input docs/reference/STALL_QB_ENGLISH_NEW.pdf --output question-bank --state tn --language en --clean
+
+# Validate the generated question bank
+npx pnpm validate --output question-bank --state tn --language en
+
+# Rebuild from scratch (same as parse with --clean)
+npx pnpm rebuild --input docs/reference/STALL_QB_ENGLISH_NEW.pdf --output question-bank --state tn --language en
+
+# Show stats (Category/Subcategory counts and Difficulty counts)
+npx pnpm stats --output question-bank --state tn --language en
+```
+
 ## License
 
 [MIT](LICENSE)
