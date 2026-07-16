@@ -32,6 +32,12 @@ PRs should be opened as drafts until self-reviewed. At least one maintainer revi
 
 Each question must be concise, unambiguous, and source-traceable. Preserve the original source separately from rewritten learner-friendly wording. Explain the correct answer without inventing legal interpretation. Mark uncertain material as draft and do not publish it.
 
+## External assets and tools
+
+React Bits and MCP Market are approved discovery sources, not automatic approvals. React Bits Pro material is excluded. For every dependency, MCP server, component, image, font, or illustration, include the source URL, exact licence, version, attribution instructions, security review notes, and a reason it is needed in the PR. MCP Market listings are third-party products; assess each project's repository, licence, maintenance, permissions, network access, and cost independently before use.
+
+The project accepts only zero-cost assets and tools whose licence permits our intended public use. If a licence is unclear, paid-only, incompatible with the MIT repository, or requires credentials outside the proposed feature's scope, do not add it. Do not commit proprietary exports, preview code, scraped content, API keys, or binary media without a documented licence record.
+
 ## Code standards
 
 Use TypeScript, strict validation at boundaries, semantic HTML, token-based styles, and small composable components. Never query Firestore directly from a visual component. Format with Prettier/Biome; lint, typecheck, run unit tests, and run relevant Playwright flows before requesting review.

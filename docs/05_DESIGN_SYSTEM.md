@@ -54,6 +54,21 @@ Motion supports orientation: answer feedback, progress updates, and panel transi
 
 Use Lucide icons only as supporting cues, always with text or an accessible label. Traffic signs are optimized SVGs with an accessible name and visible caption. Preserve source and licence metadata for every asset; no raster replacement when an SVG exists.
 
+## Approved discovery sources and licence policy
+
+| Source | Permitted use | Guardrail |
+| --- | --- | --- |
+| [React Bits](https://reactbits.dev/) | Selective text, background, and interaction effects that reinforce orientation or feedback | Use the free repository components only; do not copy React Bits Pro assets. Honour the upstream MIT + Commons Clause terms and retain required notices. |
+| [MCP Market](https://mcpmarket.com/) | Discovery of development tools, agent skills, and MCP servers | Each listing is independently licensed. Review its source, licence, maintenance, permissions, and cost before installing or using it. |
+| Lucide, Heroicons | Interface icons | Preserve licence notices; never use icons as the only accessible label. |
+| unDraw, SVG Repo, Hero Patterns | Illustrations, patterns, and simple empty-state decoration | Record the exact asset URL and its asset-specific licence; prefer original or public-domain SVGs. |
+| Google Fonts / Fontshare | Typefaces | Self-host where practical and record the font licence. |
+| Unsplash / Pexels | Non-essential editorial imagery | Verify the asset licence, author attribution preference, and suitability; do not use photography for traffic signs or safety-critical information. |
+
+Before adding any external asset or tool, record its source URL, exact licence, version/date checked, attribution requirement, file size, and removal path. Never use an unlicensed asset, a paid-only item, a Pro preview, or a tool that requires credentials/permissions beyond its feature's documented need.
+
+React Bits motion must remain progressive enhancement: no timer, answer feedback, navigation, or content remains inaccessible when animation is disabled. Prefer one memorable, low-cost motion detail per screen over pervasive effects.
+
 ## Accessibility checklist
 
 - Semantic landmarks and a skip-to-content link.
