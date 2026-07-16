@@ -9,9 +9,13 @@ import {
   Menu, 
   Sun, 
   Moon, 
-  ArrowLeftRight 
+  ArrowLeftRight,
+  LogIn,
+  LogOut,
+  User as UserIcon
 } from "lucide-react";
 import { useAppStore } from "../stores/useAppStore.js";
+import { useAuthStore } from "../stores/useAuthStore.js";
 
 interface AppShellProps {
   children: React.ReactNode;
@@ -27,6 +31,15 @@ export function AppShell({ children }: AppShellProps) {
     setActiveTab,
     setTheme
   } = useAppStore();
+
+  const { user, loading, signInWithGoogle, signOut, signInAnonymously } = useAuthStore();
+
+  // Auto anonymous login if not authenticated
+  useEffect(() => {
+    if (!loading && !user) {
+      signInAnonymously().catch(console.error);
+    }
+  }, [user, loading, signInAnonymously]);
 
   // Sync theme class on mount
   useEffect(() => {
@@ -113,7 +126,60 @@ export function AppShell({ children }: AppShellProps) {
         </nav>
 
         {/* Footer controls */}
-        <div className="p-4 border-t border-slate-200 dark:border-slate-800 space-y-2">
+        <div className="p-4 border-t border-slate-200 dark:border-slate-800 space-y-4">
+          {/* Auth Card */}
+          {loading ? (
+            <div className="flex items-center gap-3 px-3 py-2 text-xs text-slate-400 dark:text-slate-500 font-medium">
+              <div className="w-4 h-4 border-2 border-emerald-500 border-t-transparent rounded-full animate-spin"></div>
+              <span>Connecting...</span>
+            </div>
+          ) : user ? (
+            <div className="space-y-2">
+              <div className={`flex items-center gap-3 ${sidebarOpen ? "px-1" : "justify-center"}`}>
+                {user.photoURL ? (
+                  <img
+                    src={user.photoURL}
+                    alt={user.displayName || "User"}
+                    className="w-7 h-7 rounded-full border border-slate-200 dark:border-slate-700 shadow-sm shrink-0"
+                  />
+                ) : (
+                  <div className="w-7 h-7 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400 flex items-center justify-center border border-slate-200 dark:border-slate-700 shadow-sm shrink-0">
+                    <UserIcon size={14} />
+                  </div>
+                )}
+                {sidebarOpen && (
+                  <div className="min-w-0 flex-1">
+                    <span className="text-xs font-semibold block truncate">
+                      {user.isAnonymous ? "Guest Learner" : user.displayName}
+                    </span>
+                    <span className="text-[9px] text-slate-400 dark:text-slate-500 block truncate leading-none mt-0.5">
+                      {user.isAnonymous ? "Offline Storage" : "Cloud Synced"}
+                    </span>
+                  </div>
+                )}
+              </div>
+
+              {user.isAnonymous ? (
+                <button
+                  onClick={signInWithGoogle}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-all shadow-md shadow-emerald-950/10 cursor-pointer"
+                >
+                  <LogIn size={13} />
+                  {sidebarOpen && <span>Sync with Google</span>}
+                </button>
+              ) : (
+                <button
+                  onClick={signOut}
+                  className="w-full flex items-center justify-center gap-2 px-3 py-2 rounded-xl hover:bg-red-50 hover:text-red-600 dark:hover:bg-red-950/20 dark:hover:text-red-400 text-slate-500 dark:text-slate-400 font-bold text-xs transition-all cursor-pointer"
+                >
+                  <LogOut size={13} />
+                  {sidebarOpen && <span>Sign Out</span>}
+                </button>
+              )}
+            </div>
+          ) : null}
+
+          {/* Theme Toggle */}
           <button
             onClick={toggleTheme}
             aria-label={`Switch to ${theme === "light" ? "dark" : "light"} mode`}
@@ -139,13 +205,39 @@ export function AppShell({ children }: AppShellProps) {
             </span>
           </div>
           
-          <button
-            onClick={toggleTheme}
-            aria-label={`Toggle theme`}
-            className="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400"
-          >
-            {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
-          </button>
+          <div className="flex items-center gap-2">
+            {!loading && user && (
+              user.isAnonymous ? (
+                <button
+                  onClick={signInWithGoogle}
+                  aria-label="Sync with Google"
+                  className="p-2 rounded-lg text-emerald-600 dark:text-emerald-400 hover:bg-slate-100 dark:hover:bg-slate-800"
+                >
+                  <LogIn size={20} />
+                </button>
+              ) : (
+                <button
+                  onClick={signOut}
+                  aria-label="Sign out"
+                  className="p-1 rounded-full border border-slate-200 dark:border-slate-700"
+                >
+                  {user.photoURL ? (
+                    <img src={user.photoURL} alt="User Avatar" className="w-6 h-6 rounded-full" />
+                  ) : (
+                    <UserIcon size={14} className="text-slate-500" />
+                  )}
+                </button>
+              )
+            )}
+
+            <button
+              onClick={toggleTheme}
+              aria-label={`Toggle theme`}
+              className="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400"
+            >
+              {theme === "light" ? <Moon size={20} /> : <Sun size={20} />}
+            </button>
+          </div>
         </header>
 
         {/* CENTRAL CONTENT PANEL */}

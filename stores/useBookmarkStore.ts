@@ -1,5 +1,7 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
+import { auth, db } from "../lib/firebase.js";
+import { doc, setDoc } from "firebase/firestore";
 
 interface BookmarkState {
   bookmarks: string[]; // List of question IDs
@@ -16,20 +18,33 @@ export const useBookmarkStore = create<BookmarkState>()(
       addBookmark: (id) =>
         set((state) => {
           if (state.bookmarks.includes(id)) return state;
-          return { bookmarks: [...state.bookmarks, id] };
+          const nextBookmarks = [...state.bookmarks, id];
+          const currentUser = auth.currentUser;
+          if (currentUser) {
+            setDoc(doc(db, "users", currentUser.uid), { bookmarks: nextBookmarks }, { merge: true }).catch(console.error);
+          }
+          return { bookmarks: nextBookmarks };
         }),
       removeBookmark: (id) =>
-        set((state) => ({
-          bookmarks: state.bookmarks.filter((bId) => bId !== id),
-        })),
+        set((state) => {
+          const nextBookmarks = state.bookmarks.filter((bId) => bId !== id);
+          const currentUser = auth.currentUser;
+          if (currentUser) {
+            setDoc(doc(db, "users", currentUser.uid), { bookmarks: nextBookmarks }, { merge: true }).catch(console.error);
+          }
+          return { bookmarks: nextBookmarks };
+        }),
       toggleBookmark: (id) =>
         set((state) => {
           const exists = state.bookmarks.includes(id);
-          return {
-            bookmarks: exists
-              ? state.bookmarks.filter((bId) => bId !== id)
-              : [...state.bookmarks, id],
-          };
+          const nextBookmarks = exists
+            ? state.bookmarks.filter((bId) => bId !== id)
+            : [...state.bookmarks, id];
+          const currentUser = auth.currentUser;
+          if (currentUser) {
+            setDoc(doc(db, "users", currentUser.uid), { bookmarks: nextBookmarks }, { merge: true }).catch(console.error);
+          }
+          return { bookmarks: nextBookmarks };
         }),
       isBookmarked: (id) => get().bookmarks.includes(id),
     }),

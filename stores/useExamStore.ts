@@ -1,6 +1,8 @@
 import { create } from "zustand";
 import { persist } from "zustand/middleware";
 import { Question, ExamSession, ExamAttempt } from "../types/index.js";
+import { auth, db } from "../lib/firebase.js";
+import { doc, setDoc, deleteDoc, collection, getDocs, writeBatch } from "firebase/firestore";
 
 interface ExamState {
   session: ExamSession | null;
@@ -112,6 +114,11 @@ export const useExamStore = create<ExamState>()(
             questions: state.session.questions,
           };
           
+          const currentUser = auth.currentUser;
+          if (currentUser) {
+            setDoc(doc(db, "users", currentUser.uid, "attempts", attempt.id), attempt).catch(console.error);
+          }
+          
           return {
             session: {
               ...state.session,
@@ -123,7 +130,20 @@ export const useExamStore = create<ExamState>()(
         
       resetExam: () => set({ session: null }),
       
-      clearHistory: () => set({ history: [] }),
+      clearHistory: () => {
+        const currentUser = auth.currentUser;
+        if (currentUser) {
+          const attemptsCol = collection(db, "users", currentUser.uid, "attempts");
+          getDocs(attemptsCol).then((snap) => {
+            const batch = writeBatch(db);
+            snap.forEach((docSnap) => {
+              batch.delete(docSnap.ref);
+            });
+            return batch.commit();
+          }).catch(console.error);
+        }
+        set({ history: [] });
+      },
     }),
     {
       name: "mockstall-exams",
