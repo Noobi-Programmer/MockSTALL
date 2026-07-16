@@ -58,8 +58,8 @@ export function AppShell({ children }: AppShellProps) {
         }`}
       >
         {/* Brand Header */}
-        <div className={`flex items-center h-16 border-b border-slate-200 dark:border-slate-800 px-4 transition-all duration-300 ${
-          sidebarOpen ? "justify-between" : "justify-center"
+        <div className={`flex items-center h-16 border-b border-slate-200 dark:border-slate-800 transition-all duration-300 ${
+          sidebarOpen ? "px-4 justify-between" : "px-0 justify-center"
         }`}>
           {sidebarOpen ? (
             <>

@@ -16,20 +16,20 @@ import {
   BookmarkCheck
 } from "lucide-react";
 
+const localSvgSigns = [
+  "/signs/stop.svg",
+  "/signs/no_entry.svg",
+  "/signs/give_way.svg",
+  "/signs/speed_limit_50.svg",
+  "/signs/one_way.svg",
+  "/signs/left_turn_prohibited.svg",
+  "/signs/right_turn_prohibited.svg",
+  "/signs/horn_prohibited.svg"
+];
+
 export default function Home() {
   const { activeTab, setActiveTab } = useAppStore();
   const [currentSignIndex, setCurrentSignIndex] = React.useState(0);
-  
-  const localSvgSigns = [
-    "/signs/stop.svg",
-    "/signs/no_entry.svg",
-    "/signs/give_way.svg",
-    "/signs/speed_limit_50.svg",
-    "/signs/one_way.svg",
-    "/signs/left_turn_prohibited.svg",
-    "/signs/right_turn_prohibited.svg",
-    "/signs/horn_prohibited.svg"
-  ];
 
   React.useEffect(() => {
     const interval = setInterval(() => {
