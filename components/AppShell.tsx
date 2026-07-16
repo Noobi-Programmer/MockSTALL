@@ -58,24 +58,36 @@ export function AppShell({ children }: AppShellProps) {
         }`}
       >
         {/* Brand Header */}
-        <div className="flex items-center justify-between p-4 h-16 border-b border-slate-200 dark:border-slate-800">
-          <div className="flex items-center gap-3 overflow-hidden">
-            <div className="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-lg shrink-0 shadow-md shadow-emerald-950/20">
-              M
-            </div>
-            {sidebarOpen && (
-              <span className="font-bold text-lg tracking-tight bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
-                MockSTALL
-              </span>
-            )}
-          </div>
-          <button 
-            onClick={toggleSidebar}
-            aria-label={sidebarOpen ? "Collapse sidebar" : "Expand sidebar"}
-            className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600"
-          >
-            <ArrowLeftRight size={18} />
-          </button>
+        <div className={`flex items-center h-16 border-b border-slate-200 dark:border-slate-800 px-4 transition-all duration-300 ${
+          sidebarOpen ? "justify-between" : "justify-center"
+        }`}>
+          {sidebarOpen ? (
+            <>
+              <div className="flex items-center gap-3 overflow-hidden">
+                <div className="w-8 h-8 rounded-lg bg-emerald-600 flex items-center justify-center text-white font-bold text-lg shrink-0 shadow-md shadow-emerald-950/20">
+                  M
+                </div>
+                <span className="font-bold text-lg tracking-tight bg-gradient-to-r from-emerald-600 to-teal-500 bg-clip-text text-transparent">
+                  MockSTALL
+                </span>
+              </div>
+              <button 
+                onClick={toggleSidebar}
+                aria-label="Collapse sidebar"
+                className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+              >
+                <ArrowLeftRight size={18} />
+              </button>
+            </>
+          ) : (
+            <button 
+              onClick={toggleSidebar}
+              aria-label="Expand sidebar"
+              className="p-1.5 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 dark:text-slate-400 focus:outline-none focus:ring-2 focus:ring-emerald-600"
+            >
+              <Menu size={20} />
+            </button>
+          )}
         </div>
 
         {/* Navigation Items */}

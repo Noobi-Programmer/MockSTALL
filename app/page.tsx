@@ -20,17 +20,25 @@ export default function Home() {
   const { activeTab, setActiveTab } = useAppStore();
   const [currentSignIndex, setCurrentSignIndex] = React.useState(0);
   
-  const images = manifest.images || [];
+  const localSvgSigns = [
+    "/signs/stop.svg",
+    "/signs/no_entry.svg",
+    "/signs/give_way.svg",
+    "/signs/speed_limit_50.svg",
+    "/signs/one_way.svg",
+    "/signs/left_turn_prohibited.svg",
+    "/signs/right_turn_prohibited.svg",
+    "/signs/horn_prohibited.svg"
+  ];
 
   React.useEffect(() => {
-    if (images.length === 0) return;
     const interval = setInterval(() => {
-      setCurrentSignIndex((prev) => (prev + 1) % images.length);
+      setCurrentSignIndex((prev) => (prev + 1) % localSvgSigns.length);
     }, 2500);
     return () => clearInterval(interval);
-  }, [images.length]);
+  }, []);
 
-  const currentSign = images[currentSignIndex];
+  const currentSignUrl = localSvgSigns[currentSignIndex];
 
   return (
     <AppShell>
@@ -65,18 +73,14 @@ export default function Home() {
               </div>
             </div>
 
-            {/* SVG/PNG Signs Slideshow */}
+            {/* SVG Signs Slideshow */}
             <div className="relative z-10 w-28 h-28 md:w-36 md:h-36 flex items-center justify-center bg-white/10 dark:bg-black/20 rounded-2xl border border-white/10 backdrop-blur-md shadow-inner overflow-hidden shrink-0">
-              {currentSign ? (
-                <img
-                  key={currentSignIndex}
-                  src={`/${currentSign.path}`}
-                  alt="Traffic sign preview"
-                  className="w-16 h-16 md:w-20 md:h-20 object-contain animate-fade-in-out select-none pointer-events-none filter drop-shadow-[0_4px_6px_rgba(0,0,0,0.15)]"
-                />
-              ) : (
-                <HelpCircle size={40} className="text-emerald-200/50" />
-              )}
+              <img
+                key={currentSignIndex}
+                src={currentSignUrl}
+                alt="Traffic sign preview"
+                className="w-16 h-16 md:w-20 md:h-20 object-contain animate-fade-in-out select-none pointer-events-none filter drop-shadow-[0_4px_6px_rgba(0,0,0,0.15)]"
+              />
             </div>
           </div>
 

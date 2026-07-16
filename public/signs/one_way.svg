@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100%" height="100%">
+  <!-- Blue Circle Background -->
+  <circle cx="50" cy="50" r="46" fill="#2563eb" stroke="#ffffff" stroke-width="2"/>
+  <!-- White Arrow pointing Up -->
+  <path d="M50,15 L72,42 L58,42 L58,82 L42,82 L42,42 L28,42 Z" fill="#ffffff"/>
+</svg>
