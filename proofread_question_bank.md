@@ -44,7 +44,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Put on the head light and pass the bridge
 * [x] Option 3: Wait till the other vehicle crosses the bridge and then proceed
 
-**Explanation**: Observe this rule: "Wait till the other vehicle crosses the bridge and then proceed". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Wait till the other vehicle crosses the bridge and then proceed". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -99,7 +99,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Overtaking is prohibited
 * [x] Option 3: Should not drive in reverse gear
 
-**Explanation**: This sign represents: "Should not drive in reverse gear". Observe this instruction to maintain road safety and order.
+**Explanation**: You should: "Should not drive in reverse gear". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -179,7 +179,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: By colour of the vehicle.
 * [x] Option 3: By looking at the number plate of the vehicle.
 
-**Explanation**: Observe this rule: "By looking at the number plate of the vehicle.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: Transport (commercial) vehicles in India are legally distinguished by yellow registration number plates with black lettering, whereas private vehicles have white plates with black lettering.
 
 ---
 
@@ -193,7 +193,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Parking on the right allowed
 * [ ] Option 3: Compulsory turn to right
 
-**Explanation**: This sign represents: "Parking on the right allowed". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Parking on the right allowed". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -260,7 +260,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Ambulance and fire service vehicles
 * [ ] Option 3: Express, Super Express buses
 
-**Explanation**: Observe this rule: "Ambulance and fire service vehicles". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Ambulance and fire service vehicles". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -287,7 +287,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Your left side
 * [ ] Option 3: The convenient side
 
-**Explanation**: Observe this rule: "Your right side". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Your right side". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -328,7 +328,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Resting place
 * [ ] Option 3: Hospital
 
-**Explanation**: This sign represents: "First aid post". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "First aid post". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -341,7 +341,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: The left side of the road
 * [ ] Option 3: The Center of the road
 
-**Explanation**: Observe this rule: "The left side of the road". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "The left side of the road". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -355,7 +355,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Resting place
 * [ ] Option 3: First aid post
 
-**Explanation**: This sign represents: "Resting place". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Resting place". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -382,7 +382,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: No parking
 * [x] Option 3: End of speed restriction
 
-**Explanation**: This sign represents: "End of speed restriction". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "End of speed restriction". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -395,7 +395,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: When there is mist.
 * [ ] Option 3: When the opposite vehicle is not using dim light
 
-**Explanation**: Observe this rule: "When there is mist.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "When there is mist.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -409,7 +409,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Narrow bridge ahead
 * [ ] Option 3: Roads on both sides ahead
 
-**Explanation**: This sign represents: "Narrow road ahead". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Narrow road ahead". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -436,7 +436,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Level crossing unguarded
 * [ ] Option 3: Level crossing Guarded
 
-**Explanation**: This sign represents: "Level crossing unguarded". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Level crossing unguarded". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -490,7 +490,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: No entry
 * [ ] Option 3: Hospital
 
-**Explanation**: This sign represents: "Cross road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Cross road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -531,7 +531,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: apply brake
 * [ ] Option 3: proceed in the same speed
 
-**Explanation**: This sign represents: "reduce the speed by changing the gear". Observe this instruction to maintain road safety and order.
+**Explanation**: Slippery roads reduce tire traction. Lowering your speed and using engine braking (lower gear) helps prevent skidding.
 
 ---
 
@@ -544,7 +544,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Compulsory go ahead or turn left
 * [x] Option 3: Side road left
 
-**Explanation**: This sign represents: "Side road left". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Side road left". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -571,7 +571,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Sound horn continuously
 * [ ] Option 3: Horn prohibited
 
-**Explanation**: This sign represents: "Sound horn compulsory". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Sound horn compulsory". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -638,7 +638,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Near Hospital, Courts of Law
 * [ ] Option 3: Near Police Station
 
-**Explanation**: Observe this rule: "Near Hospital, Courts of Law". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Near Hospital, Courts of Law". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -652,7 +652,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: One-way
 * [ ] Option 3: Prohibited in both direction
 
-**Explanation**: This sign represents: "One-way". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "One-way". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -665,7 +665,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: for watching the traffic approaching from behind
 * [ ] Option 3: for seeing the back seat passenger
 
-**Explanation**: Observe this rule: "for watching the traffic approaching from behind". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "for watching the traffic approaching from behind". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -692,7 +692,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: permitted in autorikshaw
 * [x] Option 3: prohibited in all vehicles
 
-**Explanation**: Observe this rule: "prohibited in all vehicles". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "prohibited in all vehicles". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -746,7 +746,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: shall not smoke
 * [ ] Option 3: shall not use any light of the vehicle
 
-**Explanation**: Observe this rule: "shall not smoke". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "shall not smoke". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -801,7 +801,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Drive the vehicle at 50 km/hr
 * [ ] Option 3: drive the vehicle exceeding 50km/hr.
 
-**Explanation**: This sign represents: "Drive the vehicle not exceeding 50 km/hr.". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Drive the vehicle not exceeding 50 km/hr.". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -841,7 +841,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Registration certificate., Insurance Certificate, Tax Token, Driving Licence
 * [ ] Option 3: Registration Certificate, Permit, Trip Sheet
 
-**Explanation**: Observe this rule: "Registration certificate., Insurance Certificate, Tax Token, Driving Licence". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Registration certificate., Insurance Certificate, Tax Token, Driving Licence". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -855,7 +855,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Entry only for vehicles with width above 3.5 meters .
 * [x] Option 3: Entry for vehicles having height not exceeding 3.5 meters.
 
-**Explanation**: This sign represents: "Entry for vehicles having height not exceeding 3.5 meters.". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Entry for vehicles having height not exceeding 3.5 meters.". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -868,7 +868,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Sound horn and turn to the left
 * [x] Option 3: Show the left turn signal, keep to the left side of the road and turn to the left.
 
-**Explanation**: Observe this rule: "Show the left turn signal, keep to the left side of the road and turn to the left.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Show the left turn signal, keep to the left side of the road and turn to the left.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -895,7 +895,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: One Year
 * [ ] Option 3: Two years
 
-**Explanation**: Observe this rule: "6 months". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "6 months". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -909,7 +909,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Ahead only
 * [ ] Option 3: Entry in both direction
 
-**Explanation**: This sign represents: "Ahead only". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Ahead only". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -949,7 +949,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: He is slowing down the vehicle
 * [ ] Option 3: Allowing to overtake
 
-**Explanation**: Observe this rule: "He is slowing down the vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "He is slowing down the vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -963,7 +963,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Compulsory keep left
 * [ ] Option 3: Turn left
 
-**Explanation**: This sign represents: "Compulsory keep left". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Compulsory keep left". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -990,7 +990,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Right hand curve
 * [ ] Option 3: Keep right
 
-**Explanation**: This sign represents: "Right hand curve". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Right hand curve". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1004,7 +1004,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Slow down and proceed with caution
 * [ ] Option 3: Sound horn continuously and proceed
 
-**Explanation**: This sign represents: "Slow down and proceed with caution". Observe this instruction to maintain road safety and order.
+**Explanation**: You should: "Slow down and proceed with caution". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1018,7 +1018,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Left ascend
 * [ ] Option 3: Keep left
 
-**Explanation**: This sign represents: "Left hand curve". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Left hand curve". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1031,7 +1031,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Not show hand signal
 * [x] Option 3: Show left turn signal with his right hand
 
-**Explanation**: Observe this rule: "Show left turn signal with his right hand". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Show left turn signal with his right hand". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1045,7 +1045,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Right ascend and descend
 * [ ] Option 3: Right descend
 
-**Explanation**: This sign represents: "Right hair pin bend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Right hair pin bend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1059,7 +1059,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Right turn signal
 * [ ] Option 3: Slow down signal
 
-**Explanation**: This sign represents: "Right turn signal". Observe this instruction to maintain road safety and order.
+**Explanation**: You should: "Right turn signal". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1072,7 +1072,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Left hair pin bend
 * [ ] Option 3: Keep left
 
-**Explanation**: This sign represents: "Left hair pin bend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Left hair pin bend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1098,7 +1098,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Left reverse bend
 * [ ] Option 3: Turn right and go ahead
 
-**Explanation**: This sign represents: "Right reverse bend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Right reverse bend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1111,7 +1111,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: 15 years
 * [ ] Option 3: 5 years
 
-**Explanation**: Observe this rule: "15 years". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "15 years". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1125,7 +1125,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Left reverse bend
 * [ ] Option 3: Turn left and go ahead
 
-**Explanation**: This sign represents: "Left reverse bend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Left reverse bend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1152,7 +1152,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Speed limit
 * [x] Option 3: Axle weight limit
 
-**Explanation**: This sign represents: "Axle weight limit". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Axle weight limit". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1165,7 +1165,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Sufficient persons for loading and unloading the goods
 * [x] Option 3: As many persons as recorded in the Registration Certificate
 
-**Explanation**: Observe this rule: "As many persons as recorded in the Registration Certificate". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "As many persons as recorded in the Registration Certificate". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1179,7 +1179,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Side road right
 * [ ] Option 3: Keep right
 
-**Explanation**: This sign represents: "Side road right". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Side road right". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1206,7 +1206,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Cross Road ahead
 * [ ] Option 3: Narrow road ahead
 
-**Explanation**: This sign represents: "Major Road ahead". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Major Road ahead". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1233,7 +1233,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Turn left
 * [x] Option 3: Round about
 
-**Explanation**: This sign represents: "Round about". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Round about". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1246,7 +1246,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: To apply sudden brake
 * [x] Option 3: To park a vehicle
 
-**Explanation**: Observe this rule: "To park a vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "To park a vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1260,7 +1260,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Dangerous dip
 * [ ] Option 3: Ferry
 
-**Explanation**: This sign represents: "Dangerous dip". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Dangerous dip". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1273,7 +1273,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Violation of law
 * [ ] Option 3: Allowed when the traffic is less
 
-**Explanation**: Observe this rule: "Violation of law". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Violation of law". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1287,7 +1287,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Unguarded level cross
 * [ ] Option 3: Barrier ahead
 
-**Explanation**: This sign represents: "Guarded level cross". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Guarded level cross". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1314,7 +1314,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Y-inter section right
 * [ ] Option 3: Side road left
 
-**Explanation**: This sign represents: "Y-inter section left". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Y-inter section left". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1341,7 +1341,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Y-inter section right
 * [ ] Option 3: Side road right
 
-**Explanation**: This sign represents: "Y-inter section right". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Y-inter section right". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1368,7 +1368,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Turn right
 * [x] Option 3: Y-inter section
 
-**Explanation**: This sign represents: "Y-inter section". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Y-inter section". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1395,7 +1395,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: There are roads ahead and to the right
 * [x] Option 3: Compulsory go ahead or turn to right
 
-**Explanation**: This sign represents: "Compulsory go ahead or turn to right". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Compulsory go ahead or turn to right". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1408,7 +1408,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: The driver shall proceed, blowing the horns.
 * [ ] Option 3: The driver shall reduce the speed.
 
-**Explanation**: Observe this rule: "The driver shall stop the vehicle.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "The driver shall stop the vehicle.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1422,7 +1422,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Gravel road
 * [ ] Option 3: No entry for motor car
 
-**Explanation**: This sign represents: "Slippery road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Slippery road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1449,7 +1449,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Slippery road
 * [ ] Option 3: No entry for motor car
 
-**Explanation**: This sign represents: "Loose gravel". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Loose gravel". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1476,7 +1476,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Cycle crossing prohibited
 * [ ] Option 3: No entry for cycles
 
-**Explanation**: This sign represents: "Cycle crossing". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Cycle crossing". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1489,7 +1489,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: proceed slowly and cautiously since there is chance of students suddenly crossing the road
 * [ ] Option 3: No special care is required
 
-**Explanation**: Observe this rule: "proceed slowly and cautiously since there is chance of students suddenly crossing the road". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "proceed slowly and cautiously since there is chance of students suddenly crossing the road". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1503,7 +1503,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Possibility of cattle on road
 * [ ] Option 3: Vehicles carrying cattle prohibited
 
-**Explanation**: This sign represents: "Possibility of cattle on road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Possibility of cattle on road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1516,7 +1516,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Blow the horn and proceed
 * [ ] Option 3: Slow down and proceed with caution
 
-**Explanation**: Observe this rule: "The driver of a vehicle shall consider the white cane as a traffic sign to stop the vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "The driver of a vehicle shall consider the white cane as a traffic sign to stop the vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1557,7 +1557,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Children playing
 * [ ] Option 3: Pedestrian crossing
 
-**Explanation**: This sign represents: "Men at work". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Men at work". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1584,7 +1584,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Slippery road
 * [x] Option 3: Falling rocks
 
-**Explanation**: This sign represents: "Falling rocks". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Falling rocks". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1597,7 +1597,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: we can over take another vehicle.
 * [ ] Option 3: we can overtake another vehicle blowing horn
 
-**Explanation**: Observe this rule: "We shall not overtake another vehicle.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "We shall not overtake another vehicle.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1611,7 +1611,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Ferry
 * [ ] Option 3: Refreshment stall ahead
 
-**Explanation**: This sign represents: "Ferry". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Ferry". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1625,7 +1625,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: we shall not overtake
 * [ ] Option 3: we can overtake blowing horn
 
-**Explanation**: This sign represents: "we shall not overtake". Observe this instruction to maintain road safety and order.
+**Explanation**: If the driver in front has not signaled or indicated that it is safe to overtake, you should stay in your lane and wait.
 
 ---
 
@@ -1639,7 +1639,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Steep descend
 * [ ] Option 3: Slippery road
 
-**Explanation**: This sign represents: "Steep ascend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Steep ascend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1652,7 +1652,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: We can increase speed
 * [ ] Option 3: We can increase speed with due care
 
-**Explanation**: Observe this rule: "We shall not increase speed". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "We shall not increase speed". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1666,7 +1666,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Steep descend
 * [ ] Option 3: Slippery road
 
-**Explanation**: This sign represents: "Steep descend". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Steep descend". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1693,7 +1693,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Y-intersection
 * [x] Option 3: Road widens ahead
 
-**Explanation**: This sign represents: "Road widens ahead". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Road widens ahead". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1719,7 +1719,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Bridge ahead
 * [x] Option 3: Gap in median
 
-**Explanation**: This sign represents: "Gap in median". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Gap in median". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1732,7 +1732,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: the vehicle shall be provided with side car
 * [ ] Option 3: vehicle shall be provided with rear view mirror
 
-**Explanation**: Observe this rule: "be provided with foot rest, hand grip and sari guard". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "be provided with foot rest, hand grip and sari guard". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1746,7 +1746,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Zigzag road
 * [ ] Option 3: Ghat road
 
-**Explanation**: This sign represents: "Hump or rough road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Hump or rough road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1759,7 +1759,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: can attract fine only
 * [ ] Option 3: None of the above
 
-**Explanation**: Observe this rule: "can attract suspension of driving licence". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "can attract suspension of driving licence". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1773,7 +1773,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Railway cross ahead
 * [ ] Option 3: Weighbridge ahead
 
-**Explanation**: This sign represents: "Barrier ahead". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Barrier ahead". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1786,7 +1786,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: only fine is attracted
 * [ ] Option 3: None of the above
 
-**Explanation**: Observe this rule: "the driving licence is liable to be suspended or cancelled". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "the driving licence is liable to be suspended or cancelled". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1800,7 +1800,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Left turn
 * [ ] Option 3: Bridge ahead
 
-**Explanation**: This sign represents: "No thorough side road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "No thorough side road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1813,7 +1813,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: only fine is attracted
 * [ ] Option 3: Legitimate right of driver
 
-**Explanation**: Observe this rule: "the driving licence is liable to be suspended or cancelled". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "the driving licence is liable to be suspended or cancelled". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1827,7 +1827,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Main road ahead
 * [x] Option 3: No thorough road
 
-**Explanation**: This sign represents: "No thorough road". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "No thorough road". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1840,7 +1840,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Only fine is attracted
 * [x] Option 3: can attract suspension or cancellation of driving licence
 
-**Explanation**: Observe this rule: "can attract suspension or cancellation of driving licence". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "can attract suspension or cancellation of driving licence". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1854,7 +1854,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Parking both sides
 * [ ] Option 3: Police aid post
 
-**Explanation**: This sign represents: "Parking both sides". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Parking both sides". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1867,7 +1867,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: only fine is attracted
 * [ ] Option 3: None of the above
 
-**Explanation**: Observe this rule: "can attract suspension / cancellation of driving licence". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "can attract suspension / cancellation of driving licence". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -1881,7 +1881,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Scooters and motor cycles prohibited
 * [ ] Option 3: Scooters and motor cycles repairing
 
-**Explanation**: This sign represents: "Parking lot - scooters and motor cycles". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Parking lot - scooters and motor cycles". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1895,7 +1895,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Give proper signal, sound the horn and proceed
 * [x] Option 3: approaching the intersection on your right side and proceed after giving necessary signals.
 
-**Explanation**: This sign represents: "approaching the intersection on your right side and proceed after giving necessary signals.". Observe this instruction to maintain road safety and order.
+**Explanation**: At an uncontrolled intersection, you must yield to vehicles approaching from the right side before proceeding.
 
 ---
 
@@ -1909,7 +1909,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Parking lot - Taxis
 * [ ] Option 3: Parking for police vehicles
 
-**Explanation**: This sign represents: "Parking lot - Taxis". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Parking lot - Taxis". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -1923,7 +1923,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Stop the vehicle and wait for the green light to appear
 * [x] Option 3: Slow down the vehicle and proceed only after ensuring that it is safe to do so
 
-**Explanation**: This sign represents: "Slow down the vehicle and proceed only after ensuring that it is safe to do so". Observe this instruction to maintain road safety and order.
+**Explanation**: A flashing yellow light means you must slow down, check for traffic, and proceed only when it is completely safe.
 
 ---
 
@@ -1937,7 +1937,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Parking lot - Autorikshaws
 * [ ] Option 3: Autorikshaw parking prohibited
 
-**Explanation**: This sign represents: "Parking lot - Autorikshaws". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Parking lot - Autorikshaws". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -2004,7 +2004,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: More than three persons other than the driver.
 * [ ] Option 3: More than two persons including the driver.
 
-**Explanation**: Observe this rule: "Any person other than the driver.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Any person other than the driver.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2017,7 +2017,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Request to stop the vehicle coming from opposite direction
 * [x] Option 3: Intends to slow down the vehicle
 
-**Explanation**: Observe this rule: "Intends to slow down the vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Intends to slow down the vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2030,7 +2030,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: To the vehicles coming from the right
 * [x] Option 3: To all vehicles proceeding along the main road
 
-**Explanation**: Observe this rule: "To all vehicles proceeding along the main road". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "To all vehicles proceeding along the main road". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2043,7 +2043,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Intends to stop the vehicle
 * [ ] Option 3: Intends to turn right
 
-**Explanation**: Observe this rule: "Intends to stop the vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Intends to stop the vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2083,7 +2083,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Keeping safe distance from the vehicle ahead regulating the speed proportionately.
 * [ ] Option 3: Keeping a distance of atleast 7 metres from the vehicle ahead.
 
-**Explanation**: Observe this rule: "Driving too close behind a vehicle in a dangerousmanne r.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Driving too close behind a vehicle in a dangerousmanne r.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2110,7 +2110,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: The vehicle is not covered by a valid insurance
 * [ ] Option 3: The vehicle exceeds the speed limit
 
-**Explanation**: Observe this rule: "The vehicle is not covered by a valid registration or permit". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "The vehicle is not covered by a valid registration or permit". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2137,7 +2137,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Multi-toned horn
 * [x] Option 3: Electric horn
 
-**Explanation**: Observe this rule: "Electric horn". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Electric horn". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2150,7 +2150,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Steep descending road
 * [ ] Option 3: Steep ascending road
 
-**Explanation**: Observe this rule: "One-way road". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "One-way road". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2215,7 +2215,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Tax Token
 * [ ] Option 3: Permit
 
-**Explanation**: Observe this rule: "Registration Certificate". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Registration Certificate". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2241,7 +2241,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: can change track if required.
 * [ ] Option 3: shall stop the vehicle.
 
-**Explanation**: Observe this rule: "can change track if required.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "can change track if required.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2280,7 +2280,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Driving with sole aim of reaching the destination with no regards to road signs.
 * [ ] Option 3: Driving on the assumption that other road users will be cautious about their safety.
 
-**Explanation**: Observe this rule: "Driving cautiously anticipating violation of trafficrules and road signs both by drivers and other road users.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Driving cautiously anticipating violation of trafficrules and road signs both by drivers and other road users.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2293,7 +2293,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: A line drawn through the center of the road in yellow colour
 * [ ] Option 3: A broken white line through the center of the road
 
-**Explanation**: Observe this rule: "A line with 5 centimeters width in white or yellowcolour at the approach of road junction or pedestrian crossing". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "A line with 5 centimeters width in white or yellowcolour at the approach of road junction or pedestrian crossing". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2306,7 +2306,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Check head light
 * [ ] Option 3: Check brake
 
-**Explanation**: Observe this rule: "Check radiator water level and engine oil level". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Check radiator water level and engine oil level". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2384,7 +2384,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: in stationwagon
 * [x] Option 3: in goods carriages
 
-**Explanation**: Observe this rule: "in goods carriages". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "in goods carriages". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2397,7 +2397,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: on both sides.
 * [ ] Option 3: projected to both sides within 50 cm.
 
-**Explanation**: Observe this rule: "on both sides.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "on both sides.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2410,7 +2410,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: 100 cm
 * [ ] Option 3: 120 cm
 
-**Explanation**: Observe this rule: "100 cm". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "100 cm". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2436,7 +2436,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: 5 meters
 * [ ] Option 3: 10 meters
 
-**Explanation**: Observe this rule: "5 meters". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "5 meters". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2527,7 +2527,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: allowed as per permit
 * [ ] Option 3: 10 ton
 
-**Explanation**: Observe this rule: "allowed as per permit". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "allowed as per permit". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2540,7 +2540,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Rs- 2000/-
 * [ ] Option 3: Rs- 3000/-
 
-**Explanation**: Observe this rule: "Rs- 2000/-". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Rs- 2000/-". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2644,7 +2644,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Exceeding the speed limit
 * [x] Option 3: Exceeding the weight permitted to carry
 
-**Explanation**: Observe this rule: "Exceeding the weight permitted to carry". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Exceeding the weight permitted to carry". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2670,7 +2670,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: 3 meters
 * [ ] Option 3: no limit.
 
-**Explanation**: Observe this rule: "3.8 meters". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "3.8 meters". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2709,7 +2709,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: wear helmet
 * [ ] Option 3: wear shoes
 
-**Explanation**: Observe this rule: "wear helmet". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "wear helmet". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2800,7 +2800,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Wait until the light turns green before making the "U" turn
 * [x] Option 3: Make the "U" turn if there is a policeman at the intersection
 
-**Explanation**: Observe this rule: "Make the "U" turn if there is a policeman at the intersection". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Make the "U" turn if there is a policeman at the intersection". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2813,7 +2813,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Dangerous to all at all times
 * [ ] Option 3: Dangerous to four- wheelers vehicles
 
-**Explanation**: Observe this rule: "Dangerous to all at all times". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Dangerous to all at all times". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2852,7 +2852,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: traffic existing has right of way
 * [x] Option 3: traffic on the roundabout has right of way
 
-**Explanation**: Observe this rule: "traffic on the roundabout has right of way". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: This sign warns of an upcoming rotary/roundabout intersection. Slow down and yield to traffic inside the circle.
 
 ---
 
@@ -2865,7 +2865,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Otherwise you will be caught by the traffic police
 * [ ] Option 3: It is necessary for uniformity on the road
 
-**Explanation**: Observe this rule: "It is for your individual safety". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "It is for your individual safety". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2878,7 +2878,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: to warn other drivers of your presence
 * [ ] Option 3: to attract a friend’s attention
 
-**Explanation**: Observe this rule: "to give you right of way". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "to give you right of way". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2891,7 +2891,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: overtake from the left
 * [ ] Option 3: pedestrians
 
-**Explanation**: Observe this rule: "patiently". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "patiently". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2917,7 +2917,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: two wheelers
 * [x] Option 3: traffic at 40 km/h
 
-**Explanation**: Observe this rule: "traffic at 40 km/h". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "traffic at 40 km/h". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -2982,7 +2982,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: it is foggy
 * [ ] Option 3: following a vehicle
 
-**Explanation**: Observe this rule: "it is foggy". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "it is foggy". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3008,7 +3008,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: touch the breaks to show your brake lights
 * [x] Option 3: allow the vehicle to over take, if safe
 
-**Explanation**: Observe this rule: "allow the vehicle to over take, if safe". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "allow the vehicle to over take, if safe". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3034,7 +3034,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: in case its fog lights dazzle you
 * [x] Option 3: in case it stop suddenly
 
-**Explanation**: Observe this rule: "in case it stop suddenly". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "in case it stop suddenly". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3047,7 +3047,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: over inflated tyre
 * [x] Option 3: under inflated tyre
 
-**Explanation**: This sign represents: "under inflated tyre". Observe this instruction to maintain road safety and order.
+**Explanation**: Low tire pressure increases the tires' contact patch, creating steering resistance and making the wheel hard to turn.
 
 ---
 
@@ -3060,7 +3060,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: passing very close to you by driving in the zig zag manner
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: Motorcyclists frequently cause hazards through unsafe actions like speeding, sudden lane changes, and tailgating.
 
 ---
 
@@ -3073,7 +3073,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: move forward slowly
 * [x] Option 3: wait until the vehicle turn to right side
 
-**Explanation**: This sign represents: "wait until the vehicle turn to right side". Observe this instruction to maintain road safety and order.
+**Explanation**: Even if a vehicle is flashing its turn signal, wait to confirm they actually begin the turn before you pull out.
 
 ---
 
@@ -3086,7 +3086,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: look at right and move slowly
 * [ ] Option 3: move quickly
 
-**Explanation**: This sign represents: "look both ways and move carefully". Observe this instruction to maintain road safety and order.
+**Explanation**: When approaching intersections with restricted visibility, slow down, look in both directions, and proceed cautiously.
 
 ---
 
@@ -3099,7 +3099,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: When your vehicle is parked and the same is causing inconvenience to other road users
 * [ ] Option 3: when your vehicle parked at a no parking area
 
-**Explanation**: This sign represents: "When your vehicle is parked and the same is causing inconvenience to other road users". Observe this instruction to maintain road safety and order.
+**Explanation**: Hazard lights should be used when your vehicle is stopped or parked in a way that causes a temporary obstruction.
 
 ---
 
@@ -3112,7 +3112,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: always use your head lights in low beam
 * [ ] Option 3: always use hazard light
 
-**Explanation**: This sign represents: "always use your head lights in low beam". Observe this instruction to maintain road safety and order.
+**Explanation**: Driving with low beams in well-lit areas provides visibility without causing blinding glare for other drivers.
 
 ---
 
@@ -3125,7 +3125,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: skid
 * [ ] Option 3: wear
 
-**Explanation**: This sign represents: "skid". Observe this instruction to maintain road safety and order.
+**Explanation**: ABS prevents wheels from locking up under heavy braking, allowing you to maintain steering control and avoiding skidding.
 
 ---
 
@@ -3138,7 +3138,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: low beam head light
 * [ ] Option 3: high beam head light
 
-**Explanation**: This sign represents: "low beam head light". Observe this instruction to maintain road safety and order.
+**Explanation**: Use low beams when following other vehicles at night to avoid blinding their rear view mirrors.
 
 ---
 
@@ -3151,7 +3151,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: sound horn continually
 * [ ] Option 3: side only
 
-**Explanation**: This sign represents: "left side". Observe this instruction to maintain road safety and order.
+**Explanation**: Keep to the left side of the road to allow overtaking vehicles to pass safely on your right.
 
 ---
 
@@ -3164,7 +3164,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: take less time for your journey
 * [x] Option 3: reduces time to react to hazard
 
-**Explanation**: This sign represents: "reduces time to react to hazard". Observe this instruction to maintain road safety and order.
+**Explanation**: Higher speeds significantly reduce the time you have to detect and react to hazards, increasing stopping distances.
 
 ---
 
@@ -3177,7 +3177,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: reacting to wrong behaviour of other drivers
 * [ ] Option 3: observing the dash board guages
 
-**Explanation**: This sign represents: "reacting to wrong behaviour of other drivers". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "reacting to wrong behaviour of other drivers". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3203,7 +3203,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: below 50 km/hr.
 * [ ] Option 3: up to a maximum legal speed permitted to your vehicle
 
-**Explanation**: Observe this rule: "below 50 km/hr.". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "below 50 km/hr.". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3216,7 +3216,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: beware of pedestrians
 * [ ] Option 3: switch on the head lights
 
-**Explanation**: This sign represents: "slow down and do not over take". Observe this instruction to maintain road safety and order.
+**Explanation**: Overtaking on bridges is highly dangerous and illegal due to narrow lanes and lack of escape routes.
 
 ---
 
@@ -3229,7 +3229,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: avoid skid
 * [ ] Option 3: to pass the vehicle from behind
 
-**Explanation**: This sign represents: "improve your view of the road". Observe this instruction to maintain road safety and order.
+**Explanation**: This cautionary sign warns of a sharp curve to the right ahead. Slow down before entering.
 
 ---
 
@@ -3242,7 +3242,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: maintain your speed and sound the horn
 * [ ] Option 3: use hazard warning light
 
-**Explanation**: This sign represents: "slow the vehicle". Observe this instruction to maintain road safety and order.
+**Explanation**: Slow down at staggered junctions as vehicles may emerge from either side unexpectedly.
 
 ---
 
@@ -3255,7 +3255,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: behind the line and move forward slowly as vision improves
 * [ ] Option 3: only if you are turning to the right
 
-**Explanation**: This sign represents: "behind the line and move forward slowly as vision improves". Observe this instruction to maintain road safety and order.
+**Explanation**: At blind junctions, stop completely behind the line, then creep forward slowly until you have a clear view.
 
 ---
 
@@ -3268,7 +3268,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Turn back carefully and drive away
 * [ ] Option 3: continue to the end of the road
 
-**Explanation**: This sign represents: "Turn back carefully and drive away". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign indicates that traffic is restricted to a single direction on this road to prevent head-on collisions.
 
 ---
 
@@ -3295,7 +3295,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: wait behind the vehicle
 * [ ] Option 3: over take on the right hand side
 
-**Explanation**: This sign represents: "wait behind the vehicle". Observe this instruction to maintain road safety and order.
+**Explanation**: This cautionary sign warns of an upcoming four-way intersection. Slow down and watch for traffic from all directions.
 
 ---
 
@@ -3308,7 +3308,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: keep the lane with the least traffic
 * [ ] Option 3: always keep to the right lane at high speed
 
-**Explanation**: Observe this rule: "keep to the left lane unless over taking". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "keep to the left lane unless over taking". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3321,7 +3321,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: accelerate to move quickly
 * [x] Option 3: give way to on coming traffic
 
-**Explanation**: Observe this rule: "give way to on coming traffic". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "give way to on coming traffic". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3334,7 +3334,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: means no overtaking
 * [x] Option 3: edge of carriage way
 
-**Explanation**: Observe this rule: "edge of carriage way". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "edge of carriage way". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3348,7 +3348,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Red Triangles
 * [ ] Option 3: Base triangles
 
-**Explanation**: This sign represents: "Red/Blue circles". Observe this instruction to maintain road safety and order.
+**Explanation**: Mandatory traffic signs in India are circular, with red borders for prohibitions and blue backgrounds for commands.
 
 ---
 
@@ -3361,7 +3361,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: cross it when it is safe and come back after over taking
 * [ ] Option 3: not cross it under any circumstances
 
-**Explanation**: Observe this rule: "cross it when it is safe and come back after over taking". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "cross it when it is safe and come back after over taking". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3374,7 +3374,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: cannot cross for over taking
 * [ ] Option 3: cannot stop
 
-**Explanation**: Observe this rule: "cannot cross for over taking". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "cannot cross for over taking". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3387,7 +3387,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: turn , watch in the rear wiew mirror
 * [ ] Option 3: wait for signal to turn red
 
-**Explanation**: This sign represents: "turn , watch in the rear wiew mirror". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "turn , watch in the rear wiew mirror". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3400,7 +3400,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Look in the mirror give signal and turn
 * [ ] Option 3: show the signal pass the vehicle from the opposite direction and turn
 
-**Explanation**: Observe this rule: "Move forward since prohibited". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Move forward since prohibited". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3413,7 +3413,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: look around the vehicle
 * [ ] Option 3: sound horn and move ahead
 
-**Explanation**: This sign represents: "use the rear view mirrors, check in the blind spot and give signal". Observe this instruction to maintain road safety and order.
+**Explanation**: When pulling out from a parking space, check mirrors, look over your shoulder for blind spots, and signal your intent.
 
 ---
 
@@ -3426,7 +3426,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: in an emergency or brake down
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: On motorways, you must only stop when directed by police, in emergencies, or when traffic signals require it.
 
 ---
 
@@ -3439,7 +3439,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: the left hand lane
 * [ ] Option 3: on the shoulder of the road
 
-**Explanation**: This sign represents: "the left hand lane". Observe this instruction to maintain road safety and order.
+**Explanation**: To make a left turn, position your vehicle in the leftmost lane well in advance to prevent cutting off other drivers.
 
 ---
 
@@ -3452,7 +3452,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: stop until other lane is cleared
 * [ ] Option 3: show signal and cut across
 
-**Explanation**: This sign represents: "continue in that lane". Observe this instruction to maintain road safety and order.
+**Explanation**: If you are in the wrong lane at a busy junction, follow through with that lane's direction instead of making sudden dangerous maneuvers.
 
 ---
 
@@ -3465,7 +3465,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: No signals is required
 * [ ] Option 3: use hazard warning lamp
 
-**Explanation**: This sign represents: "No signals is required". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign warns of an upcoming rotary/roundabout intersection. Slow down and yield to traffic inside the circle.
 
 ---
 
@@ -3478,7 +3478,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: on a one way road
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: Do not reverse on main highways, one-way streets, or busy junctions where it creates a serious hazard.
 
 ---
 
@@ -3491,7 +3491,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: at any time
 * [x] Option 3: legally not permitted
 
-**Explanation**: This sign represents: "legally not permitted". Observe this instruction to maintain road safety and order.
+**Explanation**: Reversing from a minor side road into a major main road is illegal and highly dangerous due to fast-moving traffic.
 
 ---
 
@@ -3518,7 +3518,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: cover the blind spot totally
 * [ ] Option 3: judge the speed of following vehicle
 
-**Explanation**: This sign represents: "give a wider field of vision". Observe this instruction to maintain road safety and order.
+**Explanation**: Rear view mirrors are slightly convex (curved outward) to provide a wider field of view behind the vehicle.
 
 ---
 
@@ -3531,7 +3531,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Disturbing the concentration of the driver
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "all of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3544,7 +3544,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: plants and animals only
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "all of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3557,7 +3557,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: an offence under the law as it causes noise pollution
 * [ ] Option 3: for avoiding accident
 
-**Explanation**: This sign represents: "an offence under the law as it causes noise pollution". Observe this instruction to maintain road safety and order.
+**Explanation**: Multi-toned or musical horns are illegal as they cause noise pollution and distract other road users.
 
 ---
 
@@ -3570,7 +3570,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: pump the pedal when braking
 * [x] Option 3: consult your mechanic
 
-**Explanation**: This sign represents: "consult your mechanic". Observe this instruction to maintain road safety and order.
+**Explanation**: If your vehicle pulls to one side during braking, it indicates uneven brake wear or system failure; consult a mechanic.
 
 ---
 
@@ -3583,7 +3583,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: error of driver
 * [x] Option 3: both of the above
 
-**Explanation**: This sign represents: "both of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: Skidding is commonly caused by sudden braking, harsh acceleration, or driving too fast for road conditions.
 
 ---
 
@@ -3609,7 +3609,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: an area not covered by head lights
 * [ ] Option 3: an area not covered by the rear view mirror inside your vehicle
 
-**Explanation**: This sign represents: "An area not seen in your rear view mirrors". Observe this instruction to maintain road safety and order.
+**Explanation**: Blind spots are areas around your vehicle that cannot be seen in standard rear-view or side mirrors.
 
 ---
 
@@ -3635,7 +3635,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Drunken driving
 * [ ] Option 3: Both of the above
 
-**Explanation**: Observe this rule: "Drunken driving". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Drunken driving". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -3648,7 +3648,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: punishable offence under section 184of M.V. act
 * [ ] Option 3: both of the above are correct
 
-**Explanation**: This sign represents: "punishable offence under section 184of M.V. act". Observe this instruction to maintain road safety and order.
+**Explanation**: Dangerous driving is a serious criminal offense punishable under Section 184 of the Motor Vehicles Act.
 
 ---
 
@@ -3674,7 +3674,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: To prevent aggravating the injury and its effects
 * [ ] Option 3: all of the above
 
-**Explanation**: This sign represents: "To prevent aggravating the injury and its effects". Observe this instruction to maintain road safety and order.
+**Explanation**: The primary goal of first aid is to preserve life, stabilize the casualty, and prevent their injuries from worsening.
 
 ---
 
@@ -3687,7 +3687,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: it reduce your concentration and attention
 * [ ] Option 3: it increase your confidence
 
-**Explanation**: This sign represents: "it reduce your concentration and attention". Observe this instruction to maintain road safety and order.
+**Explanation**: Alcohol slows down your brain functions, reducing concentration, coordination, and reaction time.
 
 ---
 
@@ -3752,7 +3752,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: prevent moisture from building up inside the braking system
 * [x] Option 3: prevent wheels from locking up on braking and avoid skidding of the tyres
 
-**Explanation**: This sign represents: "prevent wheels from locking up on braking and avoid skidding of the tyres". Observe this instruction to maintain road safety and order.
+**Explanation**: ABS prevents wheels from locking up under heavy braking, allowing you to maintain steering control and avoiding skidding.
 
 ---
 
@@ -3765,7 +3765,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: smooth progressive braking
 * [x] Option 3: reduction of braking effectiveness
 
-**Explanation**: This sign represents: "reduction of braking effectiveness". Observe this instruction to maintain road safety and order.
+**Explanation**: Brake fade is the loss of stopping power due to excessive heat build-up in the brake pads during prolonged braking.
 
 ---
 
@@ -3778,7 +3778,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: repeatedly pump the brake pedal
 * [x] Option 3: select a suitable higher power gear and apply brakes if only necessary
 
-**Explanation**: This sign represents: "select a suitable higher power gear and apply brakes if only necessary". Observe this instruction to maintain road safety and order.
+**Explanation**: Brake fade is the loss of stopping power due to excessive heat build-up in the brake pads during prolonged braking.
 
 ---
 
@@ -3804,7 +3804,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Move over to the left
 * [x] Option 3: Stay further back
 
-**Explanation**: This sign represents: "Stay further back". Observe this instruction to maintain road safety and order.
+**Explanation**: Staying further behind large vehicles increases your field of view ahead and places you outside their blind spots.
 
 ---
 
@@ -3817,7 +3817,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Watch flood level guage drive in high torque gear with high acceleration
 * [ ] Option 3: Drive in high torque gear with low acceleration
 
-**Explanation**: This sign represents: "Watch flood level guage drive in high torque gear with high acceleration". Observe this instruction to maintain road safety and order.
+**Explanation**: When driving through water, use a low gear with high RPMs to prevent water from entering the exhaust pipe and stalling.
 
 ---
 
@@ -3830,7 +3830,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Speed governor
 * [x] Option 3: Brake system
 
-**Explanation**: This sign represents: "Brake system". Observe this instruction to maintain road safety and order.
+**Explanation**: Driving downhill in neutral disables engine braking, overheating and wearing out the mechanical brakes rapidly.
 
 ---
 
@@ -3843,7 +3843,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: assist with braking
 * [x] Option 3: reduce driving effort
 
-**Explanation**: This sign represents: "reduce driving effort". Observe this instruction to maintain road safety and order.
+**Explanation**: Power-assisted steering reduces the physical effort required to turn the steering wheel, improving driver comfort.
 
 ---
 
@@ -3856,7 +3856,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: plan and take earlier action in using brake
 * [ ] Option 3: slow down by using gears only
 
-**Explanation**: This sign represents: "plan and take earlier action in using brake". Observe this instruction to maintain road safety and order.
+**Explanation**: Avoid harsh driving by scanning the road ahead, planning maneuvers, and braking smoothly and early.
 
 ---
 
@@ -3869,7 +3869,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: cornering
 * [x] Option 3: both of the above
 
-**Explanation**: This sign represents: "both of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "both of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3882,7 +3882,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: adjust your speed
 * [x] Option 3: both of the above
 
-**Explanation**: This sign represents: "both of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign warns of an upcoming rotary/roundabout intersection. Slow down and yield to traffic inside the circle.
 
 ---
 
@@ -3895,7 +3895,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: For slowing down the rear vehicle
 * [x] Option 3: for emergency parking especially on high ways and busy roads
 
-**Explanation**: This sign represents: "for emergency parking especially on high ways and busy roads". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "for emergency parking especially on high ways and busy roads". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3908,7 +3908,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: has a plastic layer pasted between dual glasses
 * [x] Option 3: both of the above
 
-**Explanation**: This sign represents: "both of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "both of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3934,7 +3934,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: inform the insurance authorities as soon as possible
 * [x] Option 3: inform the police station having jurisdiction over the place in which the accident occurred within 24 hours
 
-**Explanation**: This sign represents: "inform the police station having jurisdiction over the place in which the accident occurred within 24 hours". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "inform the police station having jurisdiction over the place in which the accident occurred within 24 hours". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3960,7 +3960,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: dark clothing
 * [ ] Option 3: none of this
 
-**Explanation**: This sign represents: "bright clothing". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "bright clothing". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3973,7 +3973,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: quickly open the door and get down
 * [ ] Option 3: do not open the right doors and get down through the left only
 
-**Explanation**: This sign represents: "ensure that no vehicle is passing by". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "ensure that no vehicle is passing by". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3986,7 +3986,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: loading it towards the front
 * [x] Option 3: spreading the load evenly
 
-**Explanation**: This sign represents: "spreading the load evenly". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "spreading the load evenly". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -3999,7 +3999,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: to set your rear ward vision
 * [x] Option 3: to prevent sand being blown into the eyes of other road users
 
-**Explanation**: This sign represents: "to prevent sand being blown into the eyes of other road users". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "to prevent sand being blown into the eyes of other road users". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4012,7 +4012,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: as per permit
 * [x] Option 3: none
 
-**Explanation**: This sign represents: "none". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "none". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4025,7 +4025,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: the left side mirror
 * [ ] Option 3: look behind over your right shoulders
 
-**Explanation**: This sign represents: "the left side mirror". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "the left side mirror". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4038,7 +4038,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: signal left with indicator and move
 * [ ] Option 3: use only the off side mirror and move away quickly
 
-**Explanation**: This sign represents: "using your mirrors look behind and give proper signal". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "using your mirrors look behind and give proper signal". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4051,7 +4051,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: pedestrian
 * [x] Option 3: both
 
-**Explanation**: This sign represents: "both". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "both". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4064,7 +4064,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: amount by which a vehicle cuts corners
 * [x] Option 3: amount of space needed for the vehicle to turn
 
-**Explanation**: This sign represents: "amount of space needed for the vehicle to turn". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "amount of space needed for the vehicle to turn". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4077,7 +4077,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: there is no mist or water in your rear view mirror
 * [x] Option 3: your vehicle is traveling slowly in a straight line
 
-**Explanation**: This sign represents: "your vehicle is traveling slowly in a straight line". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "your vehicle is traveling slowly in a straight line". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4103,7 +4103,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: for cleaning the wind shield at any season
 * [ ] Option 3: as a signal to the on coming vehicle to stop approaching
 
-**Explanation**: This sign represents: "for cleaning the wind shield at any season". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "for cleaning the wind shield at any season". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4155,7 +4155,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: spare wheel
 * [ ] Option 3: audio system
 
-**Explanation**: Observe this rule: "First aid box". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "First aid box". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4168,7 +4168,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: 2.5 meters
 * [x] Option 3: safe distance
 
-**Explanation**: This sign represents: "safe distance". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "safe distance". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4181,7 +4181,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: direction posts and marking on road
 * [x] Option 3: all of the above
 
-**Explanation**: Observe this rule: "all of the above". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "all of the above". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4194,7 +4194,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: fuel and lubricant of the vehicles
 * [ ] Option 3: safely packed catridge of small arms
 
-**Explanation**: Observe this rule: "fuel and lubricant of the vehicles". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "fuel and lubricant of the vehicles". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4207,7 +4207,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: prohibited areas by notification of the authority
 * [ ] Option 3: rural roads
 
-**Explanation**: Observe this rule: "prohibited areas by notification of the authority". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "prohibited areas by notification of the authority". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4220,7 +4220,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Seat belt
 * [ ] Option 3: none of above
 
-**Explanation**: This sign represents: "Seat belt". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Seat belt". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4233,7 +4233,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: crash guard
 * [x] Option 3: both of the above
 
-**Explanation**: This sign represents: "both of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "both of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4246,7 +4246,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: left
 * [ ] Option 3: middle
 
-**Explanation**: This sign represents: "right". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "right". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4259,7 +4259,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: spare wheel, tools, tension of all drive belts
 * [x] Option 3: all of the above
 
-**Explanation**: This sign represents: "all of the above". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "all of the above". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4272,7 +4272,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: during night driving
 * [ ] Option 3: driving on ghat roads
 
-**Explanation**: This sign represents: "Minimum distance required for changing direction". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Minimum distance required for changing direction". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4285,7 +4285,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: park the vehicle on foot path away from traffic
 * [ ] Option 3: use tyre jacky to prevent roling
 
-**Explanation**: This sign represents: "park out side of the carriage way and use park light and hand brake". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "park out side of the carriage way and use park light and hand brake". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4298,7 +4298,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: can be used after certification from authorities
 * [ ] Option 3: cannot be used even in case of modern LPG inbuilt models
 
-**Explanation**: Observe this rule: "can be used after certification from authorities". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "can be used after certification from authorities". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4311,7 +4311,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: cost effective
 * [x] Option 3: all of the above
 
-**Explanation**: Observe this rule: "all of the above". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "all of the above". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4324,7 +4324,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: lane changing is prohibited by law
 * [ ] Option 3: peep and see backwards through the front window before changing lanes
 
-**Explanation**: Observe this rule: "use appropriate indicator signal before changing lanes". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "use appropriate indicator signal before changing lanes". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4337,7 +4337,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: registered travellers and side cars
 * [ ] Option 3: all of the above
 
-**Explanation**: Observe this rule: "mechanically disabled or incompletely assembled motor vehicles". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "mechanically disabled or incompletely assembled motor vehicles". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4350,7 +4350,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: a safe driver since high beam lights up the road
 * [ ] Option 3: not obeying law
 
-**Explanation**: This sign represents: "driving with bad manners since high beams blind others". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "driving with bad manners since high beams blind others". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4363,7 +4363,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Look through Rear view mirror and change lane if it is safe to do
 * [x] Option 3: both of the above
 
-**Explanation**: Observe this rule: "both of the above". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "both of the above". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4376,7 +4376,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: pass the vehicle from the convenient side
 * [x] Option 3: pass the vehicle from the right hand side after getting signal from the vehicle at the front
 
-**Explanation**: This sign represents: "pass the vehicle from the right hand side after getting signal from the vehicle at the front". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "pass the vehicle from the right hand side after getting signal from the vehicle at the front". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4389,7 +4389,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: show signal to other traffic and then move carefully
 * [ ] Option 3: proceed with caution after making sure that there is no vehicle in the vicinity that may cause an accident
 
-**Explanation**: This sign represents: "show signal to other traffic and then move carefully". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "show signal to other traffic and then move carefully". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4402,7 +4402,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: the vehicle approaching
 * [ ] Option 3: none of the cars
 
-**Explanation**: This sign represents: "Vehicle on the main road". Observe this instruction to maintain road safety and order.
+**Explanation**: This cautionary sign warns of an upcoming four-way intersection. Slow down and watch for traffic from all directions.
 
 ---
 
@@ -4415,7 +4415,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: extreme left lane
 * [x] Option 3: extreme right lane
 
-**Explanation**: Observe this rule: "extreme right lane". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "extreme right lane". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4428,7 +4428,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: help the person, and call an ambulance
 * [x] Option 3: help the injured for medical aid identify yourself and then report to police
 
-**Explanation**: This sign represents: "help the injured for medical aid identify yourself and then report to police". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "help the injured for medical aid identify yourself and then report to police". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4441,7 +4441,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: on straight road
 * [ ] Option 3: in rural areas
 
-**Explanation**: This sign represents: "when the road ahead is not visible". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "when the road ahead is not visible". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4467,7 +4467,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: avoid sudden braking and acceleration
 * [ ] Option 3: vehicle should be driven at high speed
 
-**Explanation**: This sign represents: "avoid sudden braking and acceleration". Observe this instruction to maintain road safety and order.
+**Explanation**: This cautionary sign warns that the road surface ahead can be slippery. Reduce speed and avoid sudden braking.
 
 ---
 
@@ -4480,7 +4480,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: stay slightly on the right or left of the vehicle
 * [ ] Option 3: none of the above
 
-**Explanation**: This sign represents: "stay slightly on the right or left of the vehicle". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "stay slightly on the right or left of the vehicle". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4494,7 +4494,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: right hand only
 * [ ] Option 3: left hand only
 
-**Explanation**: This sign represents: "right hand only". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "right hand only". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4507,7 +4507,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: parrellel to the kerb
 * [ ] Option 3: right angle to the kerb
 
-**Explanation**: This sign represents: "park the vehicle in such a way that it does not obstruct or make inconvenience to other road users". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "park the vehicle in such a way that it does not obstruct or make inconvenience to other road users". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4520,7 +4520,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: should not drive
 * [ ] Option 3: may drive if the driver has a valid personal life insurance policy
 
-**Explanation**: This sign represents: "should not drive". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "should not drive". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4533,7 +4533,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Motor Accident Claims Tribunal
 * [ ] Option 3: banker of the driver or owner
 
-**Explanation**: This sign represents: "Motor Accident Claims Tribunal". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Motor Accident Claims Tribunal". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4585,7 +4585,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: only one licence
 * [ ] Option 3: any number of licences however, each licence authorise only one class of vehicle for driving
 
-**Explanation**: Observe this rule: "only one licence". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "only one licence". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4611,7 +4611,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: No, you should not
 * [ ] Option 3: Can be provided on the bottom part of the vehicle
 
-**Explanation**: Observe this rule: "No, you should not". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "No, you should not". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4624,7 +4624,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: is an offence under law
 * [ ] Option 3: is liable for a strict warning from authorities
 
-**Explanation**: Observe this rule: "is an offence under law". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "is an offence under law". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4637,7 +4637,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: on down hill
 * [ ] Option 3: on main road
 
-**Explanation**: Observe this rule: "unless it is absolutely necessary". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "unless it is absolutely necessary". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4650,7 +4650,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: permitted, depending upon its size
 * [ ] Option 3: permitted if the object does not obstruct the view of the driver
 
-**Explanation**: Observe this rule: "against regulation". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "against regulation". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4663,7 +4663,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: stop
 * [x] Option 3: proceed with not more than 25 Km/hr and carefully
 
-**Explanation**: This sign represents: "proceed with not more than 25 Km/hr and carefully". Observe this instruction to maintain road safety and order.
+**Explanation**: This cautionary sign warns that road maintenance or construction workers are ahead. Slow down and proceed with caution.
 
 ---
 
@@ -4676,7 +4676,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: apply both front and rear brakes simultaneously
 * [ ] Option 3: apply rear brake only
 
-**Explanation**: This sign represents: "apply both front and rear brakes simultaneously". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "apply both front and rear brakes simultaneously". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4689,7 +4689,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: maintain the lane in a staggered position keeping a proper distance between motor cycle
 * [ ] Option 3: travel behind each other in a single line
 
-**Explanation**: Observe this rule: "maintain the lane in a staggered position keeping a proper distance between motor cycle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "maintain the lane in a staggered position keeping a proper distance between motor cycle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4702,7 +4702,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: go as slowly as possible
 * [ ] Option 3: slow down change to high torque gears before entering
 
-**Explanation**: This sign represents: "go as slowly as possible". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "go as slowly as possible". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4715,7 +4715,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: high speed in low torque gears
 * [x] Option 3: a moderate uniform speed of 45-55 KMPH in top gear
 
-**Explanation**: This sign represents: "a moderate uniform speed of 45-55 KMPH in top gear". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "a moderate uniform speed of 45-55 KMPH in top gear". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4728,7 +4728,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: carbon dioxide, nitrogen and water
 * [x] Option 3: carbon monoxide, nitrogen oxide, and hydro carbon
 
-**Explanation**: This sign represents: "carbon monoxide, nitrogen oxide, and hydro carbon". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "carbon monoxide, nitrogen oxide, and hydro carbon". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4741,7 +4741,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Suspension of Registration Certificates
 * [ ] Option 3: Cancellation of Insurance Certificates
 
-**Explanation**: Observe this rule: "Suspension of Registration Certificates". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Suspension of Registration Certificates". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4754,7 +4754,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: carbon monoxide
 * [ ] Option 3: chlorine
 
-**Explanation**: This sign represents: "carbon monoxide". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "carbon monoxide". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4767,7 +4767,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: It has little road grip
 * [ ] Option 3: it has too much road grip
 
-**Explanation**: This sign represents: "It has little road grip". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "It has little road grip". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4780,7 +4780,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: registration
 * [ ] Option 3: for 6 months
 
-**Explanation**: Observe this rule: "registration". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "registration". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4806,7 +4806,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: keeping a foot on the clutch pedal
 * [ ] Option 3: not using clutch at all
 
-**Explanation**: Observe this rule: "keeping a foot on the clutch pedal". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "keeping a foot on the clutch pedal". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4832,7 +4832,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: the car stop completely
 * [ ] Option 3: after signalling other cars to side
 
-**Explanation**: Observe this rule: "traffic is clear". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "traffic is clear". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4858,7 +4858,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: put on the brakes first
 * [x] Option 3: turn the steering wheel in the direction of the car is skidding
 
-**Explanation**: This sign represents: "turn the steering wheel in the direction of the car is skidding". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "turn the steering wheel in the direction of the car is skidding". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -4871,7 +4871,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: not recommended since it is a costly alternative
 * [x] Option 3: is against law
 
-**Explanation**: Observe this rule: "is against law". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "is against law". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4923,7 +4923,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: give way to the vehicles coming from the right direction
 * [ ] Option 3: use the outside lane only
 
-**Explanation**: Observe this rule: "give way to the vehicles coming from the right direction". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "give way to the vehicles coming from the right direction". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4937,7 +4937,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: come to full stop and proceed with caution
 * [ ] Option 3: not change speed if the way is clear
 
-**Explanation**: This sign represents: "slow down and be cautious to negotiate the intersection". Observe this instruction to maintain road safety and order.
+**Explanation**: You should: "slow down and be cautious to negotiate the intersection". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4963,7 +4963,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: on main road
 * [x] Option 3: at silent zone
 
-**Explanation**: Observe this rule: "at silent zone". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "at silent zone". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4976,7 +4976,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: white light
 * [ ] Option 3: blue light
 
-**Explanation**: Observe this rule: "white light". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "white light". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -4989,7 +4989,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: triangular shape
 * [ ] Option 3: rectangular shape
 
-**Explanation**: Observe this rule: "circular shape except stop and give way signs". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "circular shape except stop and give way signs". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5002,7 +5002,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: triangular shape
 * [ ] Option 3: rectangular shape
 
-**Explanation**: Observe this rule: "triangular shape". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "triangular shape". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5015,7 +5015,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: triangular shape
 * [x] Option 3: rectangular shape
 
-**Explanation**: Observe this rule: "rectangular shape". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "rectangular shape". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5028,7 +5028,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: red paint
 * [ ] Option 3: green paint
 
-**Explanation**: Observe this rule: "Creame yellow paint". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Creame yellow paint". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5041,7 +5041,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: mirror-gear-signal
 * [ ] Option 3: signal-gear-mirror
 
-**Explanation**: Observe this rule: "gear -mirror- signal". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "gear -mirror- signal". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5054,7 +5054,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: start-gear-mirror-signal- move
 * [ ] Option 3: start-mirror-signal-gear- move
 
-**Explanation**: Observe this rule: "start-gear-mirror-signal- move". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "start-gear-mirror-signal- move". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5067,7 +5067,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: use top gear with brake
 * [ ] Option 3: use brake and clutch simultaneously
 
-**Explanation**: Observe this rule: "use higher torque gear with brake". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "use higher torque gear with brake". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5093,7 +5093,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: pass it from front
 * [x] Option 3: pass it from behind
 
-**Explanation**: Observe this rule: "pass it from behind". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "pass it from behind". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5119,7 +5119,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: top gear
 * [ ] Option 3: 2nd gear
 
-**Explanation**: This sign represents: "1st gear". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "1st gear". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5132,7 +5132,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: is not encouraged
 * [ ] Option 3: is allowed in busy roads
 
-**Explanation**: This sign represents: "is allowed for safety reason". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "is allowed for safety reason". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5145,7 +5145,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: cannot be used
 * [x] Option 3: can be used with signalling device only
 
-**Explanation**: This sign represents: "can be used with signalling device only". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "can be used with signalling device only". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5158,7 +5158,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: any registered medical practitioner or doctor
 * [ ] Option 3: by the driver
 
-**Explanation**: This sign represents: "any registered medical practitioner or doctor". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "any registered medical practitioner or doctor". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5171,7 +5171,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: first gear
 * [x] Option 3: reverse gear
 
-**Explanation**: This sign represents: "reverse gear". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "reverse gear". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5184,7 +5184,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: show only hand signal
 * [x] Option 3: use both light indicators and hand signal
 
-**Explanation**: Observe this rule: "use both light indicators and hand signal". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "use both light indicators and hand signal". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5210,7 +5210,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: switch on the head lights and take way
 * [x] Option 3: give preference to the vehicles going up
 
-**Explanation**: This sign represents: "give preference to the vehicles going up". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "give preference to the vehicles going up". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5223,7 +5223,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: section 122
 * [ ] Option 3: serction 185
 
-**Explanation**: Observe this rule: "section 122". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "section 122". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5249,7 +5249,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: regarding the signal and signalling devices
 * [x] Option 3: regarding the precautions at unguarded railway level crossing
 
-**Explanation**: Observe this rule: "regarding the precautions at unguarded railway level crossing". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "regarding the precautions at unguarded railway level crossing". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5275,7 +5275,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: contract carriage except AR
 * [ ] Option 3: E.I.B
 
-**Explanation**: Observe this rule: "contract carriage except AR". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "contract carriage except AR". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5327,7 +5327,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: driving licence Under CMVR 21(25)
 * [ ] Option 3: A fine of Rs. 500/- only
 
-**Explanation**: Observe this rule: "driving licence Under CMVR 21(25)". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "driving licence Under CMVR 21(25)". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5340,7 +5340,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: 6
 * [x] Option 3: 7
 
-**Explanation**: Observe this rule: "7". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "7". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5353,7 +5353,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: over take immediately
 * [x] Option 3: keep safe distance
 
-**Explanation**: This sign represents: "keep safe distance". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "keep safe distance". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5366,7 +5366,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: humiliated
 * [x] Option 3: to correct your attitude in future
 
-**Explanation**: This sign represents: "to correct your attitude in future". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "to correct your attitude in future". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5379,7 +5379,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: while travelling straight
 * [ ] Option 3: while taking a right turn
 
-**Explanation**: Observe this rule: "while taking a left turn". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "while taking a left turn". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5392,7 +5392,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Front seat Passengers only
 * [x] Option 3: Both
 
-**Explanation**: This sign represents: "Both". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "Both". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5405,7 +5405,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: if the driver can control the vehicle safely
 * [ ] Option 3: allowed if the driver pays the fine
 
-**Explanation**: Observe this rule: "prohibited under law". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "prohibited under law". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5418,7 +5418,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Rs. 50/-
 * [x] Option 3: Rs. 100/-
 
-**Explanation**: Observe this rule: "Rs. 100/-". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Rs. 100/-". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5444,7 +5444,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: is not allowed
 * [ ] Option 3: allowed in case of emergency
 
-**Explanation**: Observe this rule: "is not allowed". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "is not allowed". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5457,7 +5457,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: by using light or mechanical indicator system
 * [x] Option 3: by using both of the above
 
-**Explanation**: Observe this rule: "by using both of the above". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "by using both of the above". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5471,7 +5471,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Staggerd junction ahead
 * [ ] Option 3: median ahead
 
-**Explanation**: This sign represents: "Staggerd junction ahead". Observe this instruction to maintain road safety and order.
+**Explanation**: You should: "Staggerd junction ahead". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5484,7 +5484,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: permitted only to extend upto one meter from the rear end of the vehicle with suitable warning lights or flags
 * [ ] Option 3: not permitted
 
-**Explanation**: Observe this rule: "permitted only to extend upto one meter from the rear end of the vehicle with suitable warning lights or flags". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "permitted only to extend upto one meter from the rear end of the vehicle with suitable warning lights or flags". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5497,7 +5497,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: The vehicle to be withdrawn from the traffic at once
 * [x] Option 3: by operating the brake at several times at a slow driving speed
 
-**Explanation**: This sign represents: "by operating the brake at several times at a slow driving speed". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "by operating the brake at several times at a slow driving speed". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5510,7 +5510,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: penalty for the driver and the owner and/ or seizure of vehicle
 * [ ] Option 3: warning
 
-**Explanation**: This sign represents: "penalty for the driver and the owner and/ or seizure of vehicle". Observe this instruction to maintain road safety and order.
+**Explanation**: This sign instructs drivers: "penalty for the driver and the owner and/ or seizure of vehicle". Make sure to recognize it to navigate intersections and lanes correctly.
 
 ---
 
@@ -5523,7 +5523,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Slow the vehicle
 * [ ] Option 3: Overtake another vehicle
 
-**Explanation**: Observe this rule: "Park the vehicle". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Park the vehicle". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5536,7 +5536,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: No
 * [ ] Option 3: Up to 2 persons are permitted
 
-**Explanation**: Observe this rule: "No". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "No". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5549,7 +5549,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: make sure that wiper blades are not old
 * [ ] Option 3: none of the above
 
-**Explanation**: Observe this rule: "use head light". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "use head light". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5562,7 +5562,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Road Divides
 * [ ] Option 3: One way
 
-**Explanation**: Observe this rule: "Lane Traffic". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Lane Traffic". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5588,7 +5588,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: No parking
 * [ ] Option 3: No Stopping
 
-**Explanation**: Observe this rule: "It act as a median". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "It act as a median". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5614,7 +5614,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Road divides
 * [ ] Option 3: Lane traffic
 
-**Explanation**: Observe this rule: "Two line traffic". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Two line traffic". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5627,7 +5627,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [x] Option 2: Safe distance
 * [ ] Option 3: Follow the vehicle
 
-**Explanation**: Observe this rule: "Safe distance". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "Safe distance". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
@@ -5640,7 +5640,7 @@ Instructions for proofreader: Check spelling, options correctness, and verify th
 * [ ] Option 2: Road signs
 * [ ] Option 3: Hazard lamp
 
-**Explanation**: Observe this rule: "warning lamps". This maintains orderly traffic flow and ensures safety for all road users.
+**Explanation**: You should: "warning lamps". This is a key road rule to keep traffic flowing smoothly and avoid accidents.
 
 ---
 
