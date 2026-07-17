@@ -7,6 +7,7 @@ import DashboardTab from "../features/dashboard/DashboardTab.js";
 import PracticeTab from "../features/practice/PracticeTab.js";
 import ExamTab from "../features/exam/ExamTab.js";
 import BookmarksTab from "../features/bookmarks/BookmarksTab.js";
+import AuditorTab from "../features/auditor/AuditorTab.js";
 
 export default function Home() {
   const { activeTab } = useAppStore();
@@ -17,6 +18,7 @@ export default function Home() {
       {activeTab === "practice" && <PracticeTab />}
       {activeTab === "exam" && <ExamTab />}
       {activeTab === "bookmarks" && <BookmarksTab />}
+      {activeTab === "auditor" && <AuditorTab />}
     </AppShell>
   );
 }

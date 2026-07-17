@@ -1,0 +1,427 @@
+[
+  {
+    "image": "images/0089fef9375513f2.png",
+    "correctText": "Stop",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/f00c7441071f3030.png",
+    "correctText": "Compulsory turn left",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/95dfab9c83128f2e.png",
+    "correctText": "Give way",
+    "question": "The following sign represents..."
+  },
+  {
+    "image": "images/470a84ac749d2a13.png",
+    "correctText": "Should not drive in reverse gear",
+    "question": "On a road designated as one way"
+  },
+  {
+    "image": "images/c60ea3cfb27cf6a1.png",
+    "correctText": "One way",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/39953b0c439cab5d.png",
+    "correctText": "Pedestrian crossing",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/a2a43a06b65b19eb.png",
+    "correctText": "Parking on the right allowed",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/e6c2da6d12a009e0.png",
+    "correctText": "Right turn prohibited",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/8591c3ff64ce7f74.png",
+    "correctText": "Horn prohibited",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/839f7103eca7cf84.png",
+    "correctText": "Narrow bridge ahead",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/e431dd8de33de7fc.png",
+    "correctText": "Hospital",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/f28023498dcf1190.png",
+    "correctText": "First aid post",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/d6c22a7e0df9b3a3.png",
+    "correctText": "Resting place",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/86f2e3f50bd07991.png",
+    "correctText": "End of speed restriction",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/c517abccfa17cfd1.png",
+    "correctText": "Narrow road ahead",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/c7d329beec546797.png",
+    "correctText": "Level crossing unguarded",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/2269f131d45e192a.png",
+    "correctText": "Overtaking prohibited",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/c22855dc2c15d314.png",
+    "correctText": "Cross road",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/f789d8e4298f2278.png",
+    "correctText": "No entry",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/f465025c5da7c4f2.png",
+    "correctText": "reduce the speed by changing the gear",
+    "question": "Where the slippery road sign is seen on the road, the driver shall"
+  },
+  {
+    "image": "images/a6beea5645fd7fca.png",
+    "correctText": "Sound horn compulsory",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/e27e98004f8ded78.png",
+    "correctText": "Compulsory turn right",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/8fc6244674cc86f2.png",
+    "correctText": "No parking",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/6d79ac1e93e4b1cc.png",
+    "correctText": "One-way",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/2d62b784a8c844b1.png",
+    "correctText": "No entry for cars and motor cycles",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4919064d6d34346a.png",
+    "correctText": "Trucks Prohibited",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/30f642e40098d037.png",
+    "correctText": "Bullock cart prohibited",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/5d34e98b7607383f.png",
+    "correctText": "Pedestrians prohibited",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/3c28c51e972fb5b6.png",
+    "correctText": "Left turn Prohibited",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/6934eda0021016ea.png",
+    "correctText": "Drive the vehicle not exceeding 50 km/hr.",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/45c3a9f0095a7658.png",
+    "correctText": "No entry for vehicles having more than 2 meters width.",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4aa01bdec33ea8d2.png",
+    "correctText": "Entry for vehicles having height not exceeding 3.5 meters.",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4f3ed0dad6ebfcff.png",
+    "correctText": "No Stopping or standing",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/773632bfdf571dc7.png",
+    "correctText": "Ahead only",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/706e60fff21578e9.png",
+    "correctText": "Compulsory ahead or turn left",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/fe953d8f8a38de5d.png",
+    "correctText": "Compulsory keep left",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/8a000e604e27f6b8.png",
+    "correctText": "Right hand curve",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/9ac601f12b66d34f.png",
+    "correctText": "Slow down and proceed with caution",
+    "question": "When you see the traffic sign School, you should"
+  },
+  {
+    "image": "images/d008de4b0409a842.png",
+    "correctText": "Left hand curve",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/1bba66dbc83416d6.png",
+    "correctText": "Right hair pin bend",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4527615421cc4fe3.png",
+    "correctText": "Right turn signal",
+    "question": "The Signal while taking U- turn"
+  },
+  {
+    "image": "images/31170cbe1afaa519.png",
+    "correctText": "Left reverse bend",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/9987af246842a905.png",
+    "correctText": "Axle weight limit",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/e10185251fc6936e.png",
+    "correctText": "Side road right",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/c374347daa7cfa80.png",
+    "correctText": "Major Road ahead",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/346b04250842e780.png",
+    "correctText": "Round about",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/e7af8e6068606fbc.png",
+    "correctText": "Dangerous dip",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/bfb48bd6e85436b6.png",
+    "correctText": "Guarded level cross",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/7f9c817436896373.png",
+    "correctText": "Y-inter section left",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/e175b897171bcbb5.png",
+    "correctText": "Y-inter section right",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/6d97d48b7b946e10.png",
+    "correctText": "Y-inter section",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4e72944e3a7d06eb.png",
+    "correctText": "Compulsory go ahead or turn to right",
+    "question": "The following sign represents.."
+  },
+  {
+    "image": "images/40183d980c7523bd.png",
+    "correctText": "Slippery road",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/4390eb111e91cefd.png",
+    "correctText": "Loose gravel",
+    "question": "The sign represents"
+  },
+  {
+    "image": "images/3aa7054508439666.png",
+    "correctText": "Cycle crossing",
+    "question": "The sign represents…."
+  },
+  {
+    "image": "images/559f1d26ceb107ba.png",
+    "correctText": "Possibility of cattle on road",
+    "question": "The sign represents….."
+  },
+  {
+    "image": "images/8ccd283d11defe47.png",
+    "correctText": "School ahead",
+    "question": "The sign represents….."
+  },
+  {
+    "image": "images/fcee65acbd2ce363.png",
+    "correctText": "Men at work",
+    "question": "The sign represents…."
+  },
+  {
+    "image": "images/c8269d85cc7b2b71.png",
+    "correctText": "Falling rocks",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/c94037afff0762d8.png",
+    "correctText": "Ferry",
+    "question": "The sign represents….."
+  },
+  {
+    "image": "images/30bee8c60039c5fa.png",
+    "correctText": "we shall not overtake",
+    "question": "The driver of the vehicle in front has not given signal for over taking……"
+  },
+  {
+    "image": "images/5e9c0c0633130d78.png",
+    "correctText": "Steep ascend",
+    "question": "The sign represents…."
+  },
+  {
+    "image": "images/98c5bc65a814f625.png",
+    "correctText": "Steep descend",
+    "question": "The sign represents….."
+  },
+  {
+    "image": "images/66b33f7ed02b6ea4.png",
+    "correctText": "Road widens ahead",
+    "question": "The sign represents….."
+  },
+  {
+    "image": "images/c75c710e9d114be5.png",
+    "correctText": "Hump or rough road",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/351f92849d4c024b.png",
+    "correctText": "Barrier ahead",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/f111e307a96add2d.png",
+    "correctText": "No thorough side road",
+    "question": "The sign represents…."
+  },
+  {
+    "image": "images/73df03bd64e7acff.png",
+    "correctText": "No thorough road",
+    "question": "The sign represents…."
+  },
+  {
+    "image": "images/523ce8979c6a6375.png",
+    "correctText": "Parking both sides",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/e8143a49ea55a299.png",
+    "correctText": "Parking lot - scooters and motor cycles",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/7e2835b2f0ffd444.png",
+    "correctText": "approaching the intersection on your right side and proceed after giving necessary signals.",
+    "question": "When you reach an intersection where there is no signal light or police man, you will…"
+  },
+  {
+    "image": "images/bb688942c4875a1e.png",
+    "correctText": "Parking lot - Taxis",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/ca0fe947dc0e971b.png",
+    "correctText": "Slow down the vehicle and proceed only after ensuring that it is safe to do so",
+    "question": "While you are approaching an intersection where the yellow signal light is blinking, you should…."
+  },
+  {
+    "image": "images/8fe368850ac37084.png",
+    "correctText": "Parking lot - Autorikshaws",
+    "question": "The sign represents…"
+  },
+  {
+    "image": "images/291d58d38bab9581.png",
+    "correctText": "Intends to turn right",
+    "question": "The signal represents…."
+  },
+  {
+    "image": "images/5a99502bfa2e631d.png",
+    "correctText": "Intends to turn left",
+    "question": "The signal represents…"
+  },
+  {
+    "image": "images/ab0e4a69463c42f6.png",
+    "correctText": "Request to stop the vehicle from behind",
+    "question": "The signal represents…"
+  },
+  {
+    "image": "images/bcf44b4292da9866.png",
+    "correctText": "Request to stop the vehicle from behind and front",
+    "question": "The signal represents…"
+  },
+  {
+    "image": "images/fd3796dc5478cc10.png",
+    "correctText": "Request to stop the vehicle from front",
+    "question": "The signal represents…"
+  },
+  {
+    "image": "images/0dfe0fa64058ad20.png",
+    "correctText": "wait behind the vehicle",
+    "question": "Approaching a cross road, the driver of the long vehicle ahead of you, signals right and moves to left, You should"
+  },
+  {
+    "image": "images/80a0750e12928f9c.png",
+    "correctText": "Red/Blue circles",
+    "question": "The mandatory signs giving orders are mostly in"
+  },
+  {
+    "image": "images/c726d092cf13b996.png",
+    "correctText": "stop behind the last vehicle in the appropriate lane",
+    "question": "When approaching from the rear, where two lanes of traffic have stopped at a signal, you should"
+  },
+  {
+    "image": "images/1bf4a302af4d7852.png",
+    "correctText": "right hand only",
+    "question": "While driving a motor cycle or an auto rickshaw hand signals can be shown by using"
+  },
+  {
+    "image": "images/943c1ab4ddce7dd4.png",
+    "correctText": "slow down and be cautious to negotiate the intersection",
+    "question": "When you approach an intersection and you are in main road without traffic lights, police man and traffic signs, you should"
+  },
+  {
+    "image": "images/f559466f898aa58b.png",
+    "correctText": "Staggerd junction ahead",
+    "question": "This sign means"
+  }
+]

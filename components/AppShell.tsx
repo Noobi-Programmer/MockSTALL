@@ -12,7 +12,8 @@ import {
   ArrowLeftRight,
   LogIn,
   LogOut,
-  User as UserIcon
+  User as UserIcon,
+  Eye
 } from "lucide-react";
 import { useAppStore } from "../stores/useAppStore.js";
 import { useAuthStore } from "../stores/useAuthStore.js";
@@ -50,7 +51,8 @@ export function AppShell({ children }: AppShellProps) {
     { id: "dashboard", label: "Dashboard", icon: LayoutDashboard },
     { id: "practice", label: "Practice Loop", icon: BookOpen },
     { id: "exam", label: "Mock Exam", icon: Clock },
-    { id: "bookmarks", label: "Bookmarks", icon: Bookmark }
+    { id: "bookmarks", label: "Bookmarks", icon: Bookmark },
+    { id: "auditor", label: "Sign Auditor", icon: Eye }
   ] as const;
 
   return (

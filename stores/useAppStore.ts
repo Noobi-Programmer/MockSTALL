@@ -3,12 +3,12 @@ import { create } from "zustand";
 interface AppState {
   sidebarOpen: boolean;
   theme: "light" | "dark";
-  activeTab: "dashboard" | "practice" | "exam" | "bookmarks";
+  activeTab: "dashboard" | "practice" | "exam" | "bookmarks" | "auditor";
   toggleSidebar: () => void;
   setSidebarOpen: (open: boolean) => void;
   toggleTheme: () => void;
   setTheme: (theme: "light" | "dark") => void;
-  setActiveTab: (tab: "dashboard" | "practice" | "exam" | "bookmarks") => void;
+  setActiveTab: (tab: "dashboard" | "practice" | "exam" | "bookmarks" | "auditor") => void;
 }
 
 export const useAppStore = create<AppState>((set) => ({
