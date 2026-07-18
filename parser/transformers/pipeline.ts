@@ -173,21 +173,36 @@ export async function runPipeline(options: ParserOptions): Promise<void> {
       }))
       .filter(item => item.str.trim().length > 0);
 
-    // Filter headers
+    // Filter headers - remove visual column headers but keep question numbers and options
     const pageItems = items.filter(item => {
       if (item.y > 790) return false;
-      if (item.str.includes("Q_NUMBER") || item.str.includes("QUESTION")) return false;
+      if (item.str === "Q_NUMBER" || item.str === "QUESTION" || 
+          item.str === "OPTION1" || item.str === "OPTION2" || 
+          item.str === "OPTION3" || item.str === "ANSWER") return false;
       return true;
     });
 
     // Find all question numbers on the page
     const qNumItems = pageItems
-      .filter(item => getColumn(item.x) === "Q_NUMBER")
+      .filter(item => {
+        const text = normalizeText(item.str);
+        // Match Q-number patterns regardless of position
+        return getColumn(item.x) === "Q_NUMBER" || 
+               /^\d+$/i.test(text) ||  // Simple numbers
+               /^Q\.?\s*\d+/i.test(text) ||  // Q. or Q  format
+               /^\d+\.\s*/i.test(text);  // 1. format
+      })
       .map(item => {
-        const num = parseInt(normalizeText(item.str), 10);
+        const text = normalizeText(item.str);
+        // Extract question number
+        let num = parseInt(text, 10);
+        // Handle "Q1", "Q.1", "1.", "Q 1" patterns
+        if (isNaN(num) && /^Q[\s\\.\\?]?\\s*\\d+/i.test(text)) {
+          num = parseInt(text.match(/Q[\\s\\.\\?]?\\s*\\d+/)?.[0].replace(/^Q[\\s\\.\\?]?/i, ""), 10);
+        }
         return { num, y: item.y };
       })
-      .filter(item => !isNaN(item.num))
+      .filter(item => !isNaN(item.num) && item.num > 0)
       .sort((a, b) => b.y - a.y);
 
     if (qNumItems.length === 0) continue;

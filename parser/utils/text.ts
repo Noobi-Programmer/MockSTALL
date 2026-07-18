@@ -20,5 +20,6 @@ export function sha256(value: Uint8Array | string): string {
 }
 
 export function stableQuestionKey(question: string): string {
-  return normalizeText(question).toLowerCase().replace(/[^a-z0-9]+/g, " ").trim();
+  // Create a stable key that preserves the core meaning while being consistent
+  return normalizeText(question).toLowerCase().replace(/[^a-z0-9\s]/g, " ").replace(/\s+/g, " ").trim();
 }

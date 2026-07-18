@@ -8,7 +8,6 @@ interface TextItem {
   hasEOL?: boolean;
 }
 
-/** Extracts a predictable line stream while retaining original 1-based page numbers. */
 export async function extractPdfText(filePath: string): Promise<SourcePage[]> {
   const pdfjs = await import("pdfjs-dist/legacy/build/pdf.mjs");
   const bytes = new Uint8Array(await readFile(filePath));
